@@ -1,0 +1,632 @@
+{
+  "en": {
+    "guide": "Guide",
+    "search": "Search the guide",
+    "empty": "No matching topics",
+    "topics": "Topics",
+    "source": "Site source",
+    "counter": "Counter",
+    "step": "Step",
+    "reset": "Reset",
+    "syntax": "SXML reference",
+    "next": "Next",
+    "required": "Sign-in requires Minecraft Services approval for Schema.",
+    "articles": {
+      "start": [
+        "First launch",
+        "Extract the Windows x64 ZIP to a writable folder. Open Schema Launcher.exe. Install Microsoft Edge WebView2 Runtime if the window stays blank.",
+        "In setup, choose a language and account. Use Accounts → Microsoft and enter the displayed code on the Microsoft page. Never share this code.",
+        "Choose Add instance, a Minecraft version and a loader. Use Vanilla for an unmodified game. Download the files, select the instance and press Play."
+      ],
+      "accounts": [
+        "Accounts & Minecraft ownership",
+        "Select a Microsoft account with access to Java Edition and a Minecraft profile. Schema checks access online before both manual and managed launches and before Horizon setup and play.",
+        "Local and Ely.by profiles can browse the launcher. To play, switch to Microsoft. If the profile is missing, check the same account in the official launcher and finish setting up your Java name.",
+        "If Minecraft Services rejects the application, its AppID needs approval. Changing your password or reinstalling Schema will not grant approval."
+      ],
+      "horizon": [
+        "Horizon",
+        "Sign in with the licensed account. Install Minecraft 26.3 locally and check that Java is available.",
+        "Open Horizon in the top bar and download the client. Prepare its resources from the local installation.",
+        "Press Play in Horizon mode. If preparation fails, check the Minecraft version and Java path before retrying."
+      ],
+      "instances": [
+        "Instances & modpacks",
+        "Stop the game and back up your worlds. Under Manage instance change the version and loader, then choose Apply and download. Check existing mods against the new loader.",
+        "For a separate setup install a modpack from Mods and modpacks. Its manifest selects the version and loader. Use Categories to group instances in the library."
+      ],
+      "mods": [
+        "Mods & packs",
+        "Select an instance → Manage instance → Mods. Use Mod catalog to filter Modrinth or CurseForge by game version and loader. A Fabric mod needs a compatible loader.",
+        "Install required dependencies. Disable duplicate or incompatible files. Update mods stores previous versions in .schema-mod-backups.",
+        "Import ZIP files in Resource packs or Shaders and enable them. Select the pack in game. Shaders also need a compatible shader mod."
+      ],
+      "worlds": [
+        "Worlds & backups",
+        "Stop the game. Open Manage instance → Worlds, select a save and choose Back up. Archives go in .schema-world-backups. Copy important archives to another drive.",
+        "Enable World copies before launch per instance. Schema keeps the last three automatic copies per world and preserves manual backups.",
+        "Choose Restore as copy. Open the new (restored) save in singleplayer. Adventure passport records changes to the mod list separately from world backups."
+      ],
+      "passport": [
+        "Adventure passport",
+        "Select an instance, open Adventure passport with Ctrl+K and record a chapter before changing mods. Add a short note.",
+        "Compare a saved chapter with the current setup to find new, updated or disabled mods. The local journal keeps up to 32 chapters. Restore worlds from a separate backup."
+      ],
+      "java": [
+        "Java & memory",
+        "Open Settings → Minecraft & Java. Match the Java major version required by your instance. Choose an installed executable or download a runtime from Temurin, Zulu or Mojang.",
+        "For a manual memory limit, turn off automatic Java and memory tuning. Save the Java path and heap size. Leave memory for Windows and other apps.",
+        "If Java fails to start, remove conflicting custom JVM flags and check the selected runtime again."
+      ],
+      "optimization": [
+        "Smart optimization",
+        "Open Settings → Smart optimization. Run the benchmark again after hardware or power changes. The GPU test measures WebView, so it cannot predict Minecraft FPS.",
+        "Select an installed build and find the best profile. Check Java, heap and collector. Automatic tuning uses available RAM at launch, up to 8 GB.",
+        "Recommended mods are optional and need a compatible loader. Review skipped files and resolve required dependencies in Mods."
+      ],
+      "workspace": [
+        "Workspace & themes",
+        "Open Widgets, search for a panel and add it. Drag it onto a floor tab to move it. Hiding a panel preserves its notes and links.",
+        "In Settings → Appearance choose a palette, accent and opacity. Personalization lets you import wallpaper or a theme and preview sounds before saving.",
+        "Use General to reopen setup or disable Discord Rich Presence. Ctrl+K finds settings and actions."
+      ],
+      "widgets": [
+        "Build a widget",
+        "Press Ctrl+Shift+D, enable developer mode and save. In DEV choose Open Testing Studio.",
+        "Try the counter below. Copy the code into the editor or import the downloaded .sxml. Widget.State declares count. Both the text and the button use that name.",
+        "Test narrow and wide previews and both themes. Fix the reported line before selecting Add to Launcher. To customize it, change the title, label or increment step."
+      ],
+      "sounds": [
+        "Sound themes",
+        "In personalization choose a theme and adjust volume. Import audio for an event such as gameStarted or error. Each clip can use 96 KiB and play for up to eight seconds.",
+        "For generated notes, paste this example in the JS editor. Preview the error event, then enable the theme and save. Limits are 32 KiB for JS and 16 KiB for CSS."
+      ],
+      "help": [
+        "Troubleshooting",
+        "Open the instance console after a failed launch and choose Analyze crash. Check Java, missing dependencies and available memory. Full output is in logs/schema-launcher.log.",
+        "For missing files, open developer mode with Ctrl+Shift+D and run the file check. Review local paths, names and tokens before sharing a report."
+      ],
+      "proxy": [
+        "CurseForge proxy",
+        "Players use the built-in proxy. For your own Worker sign in with Wrangler, review the name in server/wrangler.jsonc and run the commands below. Enter the key only at the secret prompt.",
+        "Set SCHEMA_CURSEFORGE_PROXY_URL to your HTTPS Worker URL ending in /v1. Restart Schema and check the CurseForge catalog."
+      ],
+      "build": [
+        "Build & licenses",
+        "For Windows x64 install Node.js 24, Rustup and MinGW-w64 with gcc and windres. Run the commands below in PowerShell from the launcher repository. Find the portable ZIP and SHA-256 in build.",
+        "CurseForge requests go through the Worker in server. Keep the API key in a Worker secret. Never bundle it with the desktop app.",
+        "Schema code is GPLv3. The site and its guide use AGPLv3. Minecraft, Horizon, third-party assets and dependencies have separate terms."
+      ]
+    },
+    "goalTitle": "Track a goal",
+    "goalInfo": "Declare goal as text and done as a boolean. Input and Switch update those variables through bind. If reveals the badge when done is true. These values belong to the widget and do not change game settings.",
+    "goal": "Goal",
+    "done": "Done",
+    "syntaxInfo": "Each | separates alternatives. Choose one value per attribute. The entries below describe syntax. Import a complete .sxml example above to run it."
+  },
+  "ru": {
+    "guide": "Справочник",
+    "search": "Поиск по справочнику",
+    "empty": "Ничего не найдено",
+    "topics": "Разделы",
+    "source": "Код сайта",
+    "counter": "Счётчик",
+    "step": "Шаг",
+    "reset": "Сброс",
+    "syntax": "Синтаксис SXML",
+    "next": "Далее",
+    "required": "Для входа Schema нужно одобрение Minecraft Services.",
+    "articles": {
+      "start": [
+        "Первый запуск",
+        "Распакуйте ZIP для Windows x64 в папку, где можно сохранять файлы. Откройте Schema Launcher.exe. Если окно пустое, установите Microsoft Edge WebView2 Runtime.",
+        "Выберите язык и аккаунт. В разделе «Аккаунты» выберите Microsoft и введите показанный код на странице Microsoft. Никому его не сообщайте.",
+        "Нажмите «Добавить сборку», выберите версию Minecraft и загрузчик. Для игры без модов подойдёт Vanilla. Скачайте файлы, выберите сборку и нажмите «Играть»."
+      ],
+      "accounts": [
+        "Аккаунты и лицензия Minecraft",
+        "Выберите аккаунт Microsoft с доступом к Java Edition и профилем Minecraft. Schema проверяет доступ через интернет перед обычным и ручным запуском, подготовкой ресурсов Horizon и игрой в нём.",
+        "С локальным профилем или Ely.by можно открыть лаунчер. Для игры переключитесь на Microsoft. Если профиль не найден, войдите с тем же аккаунтом в официальный лаунчер и задайте имя игрока Java.",
+        "Если Minecraft Services отклоняет приложение, его AppID должен пройти одобрение. Смена пароля и переустановка Schema здесь не помогут."
+      ],
+      "horizon": [
+        "Horizon",
+        "Войдите в аккаунт с лицензией. Установите Minecraft 26.3 на компьютер и проверьте, что доступна Java.",
+        "Откройте Horizon в верхней панели и скачайте клиент. Подготовьте ресурсы из локальной установки Minecraft.",
+        "Нажмите «Играть» в режиме Horizon. Если подготовка прервалась, проверьте версию Minecraft и путь к Java."
+      ],
+      "instances": [
+        "Сборки и модпаки",
+        "Закройте игру и сохраните копии миров. В управлении сборкой смените версию и загрузчик, примените изменения и скачайте файлы. Проверьте совместимость старых модов.",
+        "Для отдельной сборки установите модпак в разделе «Моды и модпаки». Версию и загрузчик определит манифест. В библиотеке сборки можно распределить по категориям."
+      ],
+      "mods": [
+        "Моды и наборы ресурсов",
+        "Выберите сборку → Управление сборкой → Моды. В каталоге Modrinth или CurseForge подбирайте файлы под версию игры и загрузчик. Моду для Fabric нужен совместимый загрузчик.",
+        "Установите обязательные зависимости. Отключите дубликаты и несовместимые моды. При обновлении прежние файлы сохраняются в .schema-mod-backups.",
+        "Импортируйте ZIP в разделе наборов ресурсов или шейдеров. Включите набор и выберите его в игре. Для шейдеров нужен совместимый мод."
+      ],
+      "worlds": [
+        "Миры и резервные копии",
+        "Закройте игру. В управлении сборкой откройте «Миры», выберите сохранение и создайте копию. Архив появится в .schema-world-backups. Важные архивы скопируйте на другой диск.",
+        "Включите копирование перед запуском для нужной сборки. Schema хранит три последние автоматические копии каждого мира. Ручные копии остаются.",
+        "Выберите восстановление в копию. В одиночной игре откройте новый мир с пометкой (restored). Паспорт приключений отдельно фиксирует изменения списка модов."
+      ],
+      "passport": [
+        "Паспорт приключений",
+        "Выберите сборку, найдите «Паспорт приключений» через Ctrl+K. Перед изменением модов запишите главу и добавьте заметку.",
+        "Сравните сохранённую главу с текущей сборкой, чтобы увидеть новые, обновлённые и отключённые моды. Журнал хранит до 32 глав на компьютере. Для восстановления мира нужна резервная копия."
+      ],
+      "java": [
+        "Java и память",
+        "Откройте Настройки → Minecraft и Java. Посмотрите, какая основная версия Java нужна сборке. Выберите установленную Java или скачайте среду от Temurin, Zulu или Mojang.",
+        "Чтобы задать лимит вручную, отключите автоматическую настройку Java и памяти. Сохраните путь к Java и объём памяти. Оставьте запас для Windows и других программ.",
+        "Если Java не запускается, уберите конфликтующие параметры JVM и ещё раз проверьте выбранную версию."
+      ],
+      "optimization": [
+        "Умная оптимизация",
+        "Откройте Настройки → Умная оптимизация. Повторите тест после смены оборудования или режима питания. Тест графики измеряет работу WebView и не предсказывает FPS игры.",
+        "Выберите установленную сборку и запустите подбор профиля. Проверьте Java, память и сборщик мусора. При запуске автоматическая настройка учитывает свободную память и выделяет до 8 ГБ.",
+        "Установка рекомендованных модов включается отдельно и требует совместимого загрузчика. Проверьте причины пропуска и добавьте обязательные зависимости в разделе «Моды»."
+      ],
+      "workspace": [
+        "Рабочий стол и темы",
+        "Откройте «Виджеты», найдите панель и добавьте её. Перетащите окно на вкладку другого этажа, чтобы переместить его. Если скрыть панель, заметки и ссылки сохранятся.",
+        "В настройках внешнего вида выберите палитру, акцент и прозрачность. В персонализации можно загрузить обои или тему и прослушать звуки перед сохранением.",
+        "В общих настройках можно снова открыть мастер настройки или отключить Discord Rich Presence. Ctrl+K открывает поиск действий и настроек."
+      ],
+      "widgets": [
+        "Свой виджет",
+        "Нажмите Ctrl+Shift+D, включите режим разработчика и сохраните настройки. Откройте DEV → Окно тестирования.",
+        "Попробуйте счётчик ниже. Вставьте код в редактор или импортируйте скачанный файл .sxml. В Widget.State задана переменная count. К ней обращаются и текст, и кнопка.",
+        "Проверьте узкое и широкое окно в обеих темах. Если видите ошибку, исправьте указанную строку. Нажмите «Добавить в лаунчер». Меняйте заголовок, подпись кнопки или шаг счётчика."
+      ],
+      "sounds": [
+        "Звуковые темы",
+        "В персонализации выберите тему и громкость. Загрузите звук для события gameStarted или error. Размер записи до 96 КиБ, длительность воспроизведения до восьми секунд.",
+        "Для звука из отдельных нот вставьте пример в редактор JS. Прослушайте событие error, включите тему и сохраните. Лимиты для JS и CSS — 32 и 16 КиБ."
+      ],
+      "help": [
+        "Если игра не запускается",
+        "После сбоя откройте консоль сборки и запустите анализ вылета. Проверьте Java, зависимости модов и свободную память. Полный журнал доступен в logs/schema-launcher.log.",
+        "Если файлов не хватает, откройте режим разработчика через Ctrl+Shift+D и запустите проверку файлов. Перед отправкой отчёта проверьте пути, имена и токены."
+      ],
+      "proxy": [
+        "Прокси CurseForge",
+        "Игрокам доступен встроенный прокси. Для своего Worker войдите в Wrangler, проверьте имя в server/wrangler.jsonc и выполните команды ниже. Вводите ключ только по запросу секрета.",
+        "Задайте SCHEMA_CURSEFORGE_PROXY_URL равным HTTPS-адресу своего Worker с окончанием /v1. Перезапустите Schema и проверьте каталог CurseForge."
+      ],
+      "build": [
+        "Сборка и лицензии",
+        "Для Windows x64 установите Node.js 24, Rustup и MinGW-w64 с gcc и windres. Выполните команды ниже в PowerShell из папки репозитория лаунчера. ZIP и SHA-256 появятся в build.",
+        "Запросы CurseForge идут через Worker из папки server. Храните ключ API в секрете Worker. Не включайте его в приложение.",
+        "Код Schema распространяется по GPLv3, сайт и справочник — по AGPLv3. У Minecraft, Horizon, сторонних материалов и библиотек свои условия."
+      ]
+    },
+    "goalTitle": "Отметить цель",
+    "goalInfo": "Задайте goal как строку, а done как логическое значение. Input и Switch меняют эти переменные через bind. Когда done равно true, If показывает отметку. Данные принадлежат виджету и не меняют настройки игры.",
+    "goal": "Цель",
+    "done": "Готово",
+    "syntaxInfo": "Знак | разделяет варианты. Для каждого атрибута выберите одно значение. Ниже приведены сокращённые записи. Для запуска импортируйте один из полных примеров .sxml выше."
+  },
+  "uk": {
+    "guide": "Довідник",
+    "search": "Пошук у довіднику",
+    "empty": "Нічого не знайдено",
+    "topics": "Розділи",
+    "source": "Код сайту",
+    "counter": "Лічильник",
+    "step": "Крок",
+    "reset": "Скинути",
+    "syntax": "Синтаксис SXML",
+    "next": "Далі",
+    "required": "Для входу Schema потребує схвалення Minecraft Services.",
+    "articles": {
+      "start": [
+        "Перший запуск",
+        "Розпакуйте ZIP для Windows x64 у теку з правом запису. Відкрийте Schema Launcher.exe. Якщо вікно порожнє, встановіть Microsoft Edge WebView2 Runtime.",
+        "Виберіть мову й обліковий запис. У розділі облікових записів виберіть Microsoft і введіть показаний код на сторінці Microsoft. Нікому не повідомляйте код.",
+        "Додайте збірку, виберіть версію Minecraft і завантажувач. Для гри без модів підійде Vanilla. Завантажте файли, виберіть збірку й натисніть «Грати»."
+      ],
+      "accounts": [
+        "Облікові записи й ліцензія",
+        "Виберіть обліковий запис Microsoft із доступом до Java Edition і профілем Minecraft. Schema перевіряє доступ онлайн перед звичайним і ручним запуском, підготовкою ресурсів Horizon і грою в ньому.",
+        "З локальним профілем або Ely.by можна переглядати лаунчер. Для гри перейдіть на Microsoft. Якщо немає профілю, відкрийте офіційний лаунчер із тим самим обліковим записом і задайте ім’я гравця Java.",
+        "Якщо Minecraft Services відхиляє програму, її AppID потребує схвалення. Зміна пароля чи перевстановлення Schema не допоможе."
+      ],
+      "horizon": [
+        "Horizon",
+        "Увійдіть з ліцензійним обліковим записом. Встановіть Minecraft 26.3 на комп’ютер і перевірте наявність Java.",
+        "Відкрийте Horizon на верхній панелі й завантажте клієнт. Підготуйте ресурси з локальної інсталяції.",
+        "Натисніть «Грати» в режимі Horizon. Якщо підготовка не вдалася, перевірте версію Minecraft і шлях до Java."
+      ],
+      "instances": [
+        "Збірки й модпаки",
+        "Закрийте гру й створіть копії світів. У керуванні збіркою змініть версію й завантажувач, застосуйте зміни та завантажте файли. Перевірте сумісність наявних модів.",
+        "Для окремої збірки встановіть модпак у розділі «Моди й модпаки». Маніфест визначить версію й завантажувач. У бібліотеці можна групувати збірки за категоріями."
+      ],
+      "mods": [
+        "Моди й пакети ресурсів",
+        "Відкрийте керування збіркою → Моди. Підбирайте файли Modrinth або CurseForge за версією гри й завантажувачем. Для мода Fabric потрібен сумісний завантажувач.",
+        "Встановіть обов’язкові залежності. Вимкніть дублікати й несумісні моди. Після оновлення старі файли зберігаються в .schema-mod-backups.",
+        "Імпортуйте ZIP у розділі пакетів ресурсів чи шейдерів. Увімкніть пакет і виберіть його у грі. Шейдерам потрібен сумісний мод."
+      ],
+      "worlds": [
+        "Світи й резервні копії",
+        "Закрийте гру. У керуванні збіркою відкрийте «Світи», виберіть збереження та створіть копію. Архів з’явиться в .schema-world-backups. Важливі архіви скопіюйте на інший диск.",
+        "Увімкніть копіювання перед запуском для потрібної збірки. Schema зберігає три останні автоматичні копії кожного світу й усі ручні.",
+        "Відновіть як копію. У грі для одного гравця відкрийте новий світ із позначкою (restored). Паспорт пригод окремо фіксує зміни списку модів."
+      ],
+      "passport": [
+        "Паспорт пригод",
+        "Виберіть збірку, знайдіть паспорт пригод через Ctrl+K і запишіть розділ перед зміною модів. Додайте нотатку.",
+        "Порівняйте запис із поточною збіркою, щоб побачити нові, оновлені й вимкнені моди. Локальний журнал зберігає до 32 розділів. Відновлюйте світи з окремої резервної копії."
+      ],
+      "java": [
+        "Java й пам’ять",
+        "У налаштуваннях Minecraft і Java перевірте основну версію Java, потрібну збірці. Виберіть встановлену Java або завантажте середовище Temurin, Zulu чи Mojang.",
+        "Щоб задати ліміт вручну, вимкніть автоматичне налаштування Java й пам’яті. Збережіть шлях і обсяг пам’яті. Залиште запас для Windows та інших програм.",
+        "Якщо Java не запускається, приберіть конфліктні параметри JVM і перевірте версію."
+      ],
+      "optimization": [
+        "Розумна оптимізація",
+        "Відкрийте розумну оптимізацію в налаштуваннях. Повторіть тест після зміни обладнання чи живлення. Тест графіки вимірює роботу WebView і не прогнозує FPS гри.",
+        "Для встановленої збірки запустіть підбір профілю. Перевірте Java, пам’ять і збирач сміття. Під час запуску автоматичне налаштування враховує вільну пам’ять і виділяє до 8 ГБ.",
+        "Рекомендовані моди необов’язкові й потребують сумісного завантажувача. Перевірте причини пропуску та додайте залежності в розділі «Моди»."
+      ],
+      "workspace": [
+        "Робочий стіл і теми",
+        "У розділі «Віджети» знайдіть і додайте панель. Перетягніть її на вкладку іншого поверху. Якщо сховати панель, нотатки й посилання збережуться.",
+        "У налаштуваннях вигляду виберіть палітру, акцент і прозорість. У персоналізації можна імпортувати шпалери чи тему й прослухати звуки.",
+        "У загальних налаштуваннях можна знову відкрити майстер або вимкнути Discord Rich Presence. Ctrl+K знаходить дії й налаштування."
+      ],
+      "widgets": [
+        "Власний віджет",
+        "Натисніть Ctrl+Shift+D, увімкніть режим розробника й збережіть. Відкрийте DEV → Вікно тестування.",
+        "Спробуйте лічильник нижче. Вставте код у редактор або імпортуйте завантажений .sxml. Widget.State оголошує змінну count, яку використовують текст і кнопка.",
+        "Перевірте вузький і широкий перегляд в обох темах. Виправте помилки у вказаних рядках та виберіть «Додати до лаунчера». Змінюйте заголовок, підпис чи крок."
+      ],
+      "sounds": [
+        "Звукові теми",
+        "У персоналізації виберіть тему й гучність. Імпортуйте звук для події gameStarted чи error. Запис до 96 КіБ відтворюється до восьми секунд.",
+        "Вставте приклад у редактор JS, щоб створити звук із нот. Прослухайте подію error, увімкніть тему й збережіть. Межі для JS і CSS — 32 та 16 КіБ."
+      ],
+      "help": [
+        "Якщо гра не запускається",
+        "Після збою відкрийте консоль збірки й запустіть аналіз аварії. Перевірте Java, залежності модів і вільну пам’ять. Повний журнал у logs/schema-launcher.log.",
+        "Якщо бракує файлів, відкрийте режим розробника через Ctrl+Shift+D й запустіть перевірку файлів. Перевірте шляхи, імена й токени перед надсиланням звіту."
+      ],
+      "proxy": [
+        "Проксі CurseForge",
+        "Гравцям доступний вбудований проксі. Для власного Worker увійдіть у Wrangler, перевірте назву в server/wrangler.jsonc і виконайте команди нижче. Вводьте ключ лише на запит секрету.",
+        "Задайте для SCHEMA_CURSEFORGE_PROXY_URL HTTPS-адресу свого Worker із закінченням /v1. Перезапустіть Schema й перевірте каталог CurseForge."
+      ],
+      "build": [
+        "Збирання й ліцензії",
+        "Для Windows x64 встановіть Node.js 24, Rustup і MinGW-w64 із gcc та windres. Виконайте команди нижче в PowerShell із теки репозиторію лаунчера. ZIP і SHA-256 з’являться в build.",
+        "Запити CurseForge проходять через Worker із теки server. Зберігайте ключ API у секреті Worker. Не додавайте його до програми.",
+        "Код Schema поширюється за GPLv3, сайт і довідник — за AGPLv3. Minecraft, Horizon, сторонні матеріали й бібліотеки мають власні умови."
+      ]
+    },
+    "goalTitle": "Позначити мету",
+    "goalInfo": "Задайте goal як рядок, а done як логічне значення. Input і Switch змінюють ці змінні через bind. Коли done дорівнює true, If показує позначку. Ці дані належать віджету й не змінюють налаштувань гри.",
+    "goal": "Мета",
+    "done": "Готово",
+    "syntaxInfo": "Знак | розділяє варіанти. Виберіть одне значення для кожного атрибута. Нижче подано скорочений запис. Для запуску імпортуйте повний приклад .sxml вище."
+  },
+  "es": {
+    "guide": "Guía",
+    "search": "Buscar en la guía",
+    "empty": "No hay resultados",
+    "topics": "Temas",
+    "source": "Código del sitio",
+    "counter": "Contador",
+    "step": "Paso",
+    "reset": "Reiniciar",
+    "syntax": "Referencia SXML",
+    "next": "Siguiente",
+    "required": "Minecraft Services debe aprobar Schema para iniciar sesión.",
+    "articles": {
+      "start": [
+        "Primer inicio",
+        "Extrae el ZIP de Windows x64 en una carpeta con permisos de escritura. Abre Schema Launcher.exe. Si la ventana está en blanco, instala Microsoft Edge WebView2 Runtime.",
+        "Elige idioma y cuenta. Ve a Cuentas → Microsoft e introduce el código mostrado en la página de Microsoft. No lo compartas.",
+        "Añade una instancia y elige versión de Minecraft y cargador. Usa Vanilla para jugar sin mods. Descarga los archivos, selecciona la instancia y pulsa Jugar."
+      ],
+      "accounts": [
+        "Cuentas y licencia de Minecraft",
+        "Elige una cuenta Microsoft con acceso a Java Edition y un perfil de Minecraft. Schema comprueba el acceso en línea antes del inicio manual o administrado y antes de preparar o jugar Horizon.",
+        "Los perfiles locales y Ely.by permiten explorar el lanzador. Para jugar, cambia a Microsoft. Si falta el perfil, entra con la misma cuenta en el lanzador oficial y configura tu nombre de Java.",
+        "Si Minecraft Services rechaza la aplicación, su AppID necesita aprobación. Cambiar la contraseña o reinstalar Schema no lo resuelve."
+      ],
+      "horizon": [
+        "Horizon",
+        "Entra con la cuenta con licencia. Instala Minecraft 26.3 en el equipo y comprueba que tienes Java.",
+        "Abre Horizon en la barra superior y descarga el cliente. Prepara los recursos desde la instalación local.",
+        "Pulsa Jugar en modo Horizon. Si falla la preparación, comprueba la versión de Minecraft y la ruta de Java."
+      ],
+      "instances": [
+        "Instancias y modpacks",
+        "Cierra el juego y guarda copias de tus mundos. En Gestionar instancia cambia la versión y el cargador, aplica y descarga. Comprueba que los mods sean compatibles.",
+        "Para crear otra instancia instala un modpack desde Mods y modpacks. Su manifiesto elige versión y cargador. Agrupa las instancias por categorías en la biblioteca."
+      ],
+      "mods": [
+        "Mods y paquetes",
+        "Abre Gestionar instancia → Mods. Filtra Modrinth o CurseForge por versión del juego y cargador. Un mod de Fabric necesita un cargador compatible.",
+        "Instala las dependencias obligatorias y desactiva los duplicados o incompatibles. Al actualizar, las versiones anteriores se guardan en .schema-mod-backups.",
+        "Importa archivos ZIP en paquetes de recursos o sombreadores. Actívalos y selecciónalos dentro del juego. Los sombreadores necesitan un mod compatible."
+      ],
+      "worlds": [
+        "Mundos y copias de seguridad",
+        "Cierra el juego. En Gestionar instancia → Mundos, elige una partida y crea una copia. Los archivos van a .schema-world-backups. Guarda los importantes en otra unidad.",
+        "Activa las copias antes del inicio por instancia. Schema conserva las tres últimas automáticas de cada mundo y todas las manuales.",
+        "Restaura como copia y abre la partida con el sufijo (restored) en el modo de un jugador. El pasaporte de aventuras registra aparte los cambios de mods."
+      ],
+      "passport": [
+        "Pasaporte de aventuras",
+        "Selecciona la instancia y busca el pasaporte con Ctrl+K. Registra un capítulo con una nota antes de cambiar mods.",
+        "Compara el capítulo con la configuración actual para ver los mods nuevos, actualizados o desactivados. El diario local guarda hasta 32 capítulos. Restaura mundos desde una copia aparte."
+      ],
+      "java": [
+        "Java y memoria",
+        "En Ajustes → Minecraft y Java comprueba la versión principal requerida. Elige una instalación local o descarga Java de Temurin, Zulu o Mojang.",
+        "Para fijar un límite manual, desactiva el ajuste automático de Java y memoria. Guarda la ruta y el tamaño del montón. Reserva memoria para Windows y otras aplicaciones.",
+        "Si Java no arranca, quita las opciones JVM en conflicto y comprueba la versión."
+      ],
+      "optimization": [
+        "Optimización inteligente",
+        "Abre la optimización inteligente en Ajustes. Repite la prueba tras cambios de hardware o energía. La prueba gráfica mide WebView y no predice los FPS de Minecraft.",
+        "Busca el mejor perfil para una instancia instalada. Revisa Java, memoria y recolector. El ajuste automático usa la RAM disponible al iniciar, hasta 8 GB.",
+        "Los mods recomendados son opcionales y requieren un cargador compatible. Revisa los archivos omitidos y añade las dependencias en Mods."
+      ],
+      "workspace": [
+        "Escritorio y temas",
+        "En Widgets busca y añade un panel. Arrástralo a la pestaña de otro piso. Al ocultarlo se conservan las notas y enlaces.",
+        "En Apariencia elige paleta, acento y opacidad. En Personalización importa un fondo o tema y prueba los sonidos antes de guardar.",
+        "En General puedes reabrir el asistente o desactivar Discord Rich Presence. Ctrl+K busca acciones y ajustes."
+      ],
+      "widgets": [
+        "Crea un widget",
+        "Pulsa Ctrl+Shift+D, activa el modo de desarrollador y guarda. Abre DEV → Estudio de pruebas.",
+        "Prueba el contador. Pega el código en el editor o importa el archivo .sxml descargado. Widget.State declara count, que usan el texto y el botón.",
+        "Prueba varias anchuras y ambos temas. Corrige la línea indicada y pulsa Añadir al launcher. Cambia el título, la etiqueta o el paso."
+      ],
+      "sounds": [
+        "Temas de sonido",
+        "En Personalización elige tema y volumen. Importa audio para gameStarted o error. Cada clip admite 96 KiB y hasta ocho segundos de reproducción.",
+        "Para generar notas, pega el ejemplo en el editor JS. Prueba el evento error, activa el tema y guarda. Los límites son 32 KiB para JS y 16 KiB para CSS."
+      ],
+      "help": [
+        "Si el juego no arranca",
+        "Abre la consola de la instancia tras el fallo y ejecuta el análisis. Revisa Java, dependencias y memoria libre. El registro completo está en logs/schema-launcher.log.",
+        "Si faltan archivos, abre el modo de desarrollador con Ctrl+Shift+D y ejecuta la comprobación de archivos. Revisa rutas, nombres y tokens antes de compartir informes."
+      ],
+      "proxy": [
+        "Proxy de CurseForge",
+        "Los jugadores usan el proxy integrado. Para tu propio Worker inicia sesión en Wrangler, revisa el nombre en server/wrangler.jsonc y ejecuta los comandos. Introduce la clave solo cuando se solicite el secreto.",
+        "Asigna a SCHEMA_CURSEFORGE_PROXY_URL la dirección HTTPS de tu Worker terminada en /v1. Reinicia Schema y comprueba el catálogo."
+      ],
+      "build": [
+        "Compilación y licencias",
+        "Para Windows x64 instala Node.js 24, Rustup y MinGW-w64 con gcc y windres. Ejecuta estos comandos en PowerShell desde el repositorio del lanzador. El ZIP y SHA-256 aparecerán en build.",
+        "Las consultas de CurseForge pasan por el Worker de server. Guarda la clave API como secreto del Worker. No la incluyas en la aplicación.",
+        "El código de Schema usa GPLv3. El sitio y la guía usan AGPLv3. Minecraft, Horizon, los recursos y las bibliotecas de terceros tienen sus propios términos."
+      ]
+    },
+    "goalTitle": "Marcar un objetivo",
+    "goalInfo": "Declara goal como texto y done como booleano. Input y Switch modifican esas variables mediante bind. If muestra la marca si done es true. Los valores pertenecen al widget y no cambian los ajustes del juego.",
+    "goal": "Objetivo",
+    "done": "Hecho",
+    "syntaxInfo": "El signo | separa alternativas. Elige un valor por atributo. Abajo se resume la sintaxis. Para probar un widget importa uno de los ejemplos .sxml completos de arriba."
+  },
+  "pl": {
+    "guide": "Poradnik",
+    "search": "Szukaj w poradniku",
+    "empty": "Brak wyników",
+    "topics": "Tematy",
+    "source": "Kod witryny",
+    "counter": "Licznik",
+    "step": "Krok",
+    "reset": "Wyzeruj",
+    "syntax": "Składnia SXML",
+    "next": "Dalej",
+    "required": "Logowanie wymaga zatwierdzenia Schema przez Minecraft Services.",
+    "articles": {
+      "start": [
+        "Pierwsze uruchomienie",
+        "Rozpakuj ZIP dla Windows x64 do folderu z prawem zapisu. Otwórz Schema Launcher.exe. Jeśli okno jest puste, zainstaluj Microsoft Edge WebView2 Runtime.",
+        "Wybierz język i konto. Otwórz Konta → Microsoft i wpisz wyświetlony kod na stronie Microsoft. Nikomu go nie udostępniaj.",
+        "Dodaj instancję, wybierz wersję gry i loader. Do gry bez modów wybierz Vanilla. Pobierz pliki, zaznacz instancję i kliknij Graj."
+      ],
+      "accounts": [
+        "Konta i licencja Minecraft",
+        "Wybierz konto Microsoft z dostępem do Java Edition i profilem Minecraft. Schema sprawdza dostęp online przed ręcznym i zarządzanym uruchomieniem oraz przed przygotowaniem zasobów i grą w Horizon.",
+        "Profile lokalne i Ely.by pozwalają przeglądać launcher. Aby grać, przełącz się na Microsoft. Jeśli brakuje profilu, użyj tego samego konta w oficjalnym launcherze i ustaw nazwę gracza Java.",
+        "Jeśli Minecraft Services odrzuca aplikację, jej AppID wymaga zatwierdzenia. Zmiana hasła ani ponowna instalacja Schema nie pomogą."
+      ],
+      "horizon": [
+        "Horizon",
+        "Zaloguj się na konto z licencją. Zainstaluj lokalnie Minecraft 26.3 i sprawdź dostępność Javy.",
+        "Otwórz Horizon na górnym pasku i pobierz klienta. Przygotuj zasoby z lokalnej instalacji.",
+        "Kliknij Graj w trybie Horizon. Jeśli przygotowanie się nie powiedzie, sprawdź wersję gry i ścieżkę do Javy."
+      ],
+      "instances": [
+        "Instancje i modpacki",
+        "Zamknij grę i zrób kopie światów. W zarządzaniu instancją zmień wersję i loader, zastosuj zmiany i pobierz pliki. Sprawdź zgodność dotychczasowych modów.",
+        "Aby utworzyć osobną instancję, zainstaluj modpack w sekcji modów i modpacków. Manifest określa wersję i loader. W bibliotece możesz grupować instancje według kategorii."
+      ],
+      "mods": [
+        "Mody i paczki",
+        "Otwórz zarządzanie instancją → Mody. Dobieraj pliki z Modrinth lub CurseForge do wersji gry i loadera. Mod Fabric wymaga zgodnego loadera.",
+        "Zainstaluj wymagane zależności. Wyłącz duplikaty i niezgodne mody. Aktualizacja zapisuje poprzednie pliki w .schema-mod-backups.",
+        "Zaimportuj ZIP jako paczkę zasobów lub shaderów. Włącz ją i wybierz w grze. Shadery wymagają też zgodnego moda."
+      ],
+      "worlds": [
+        "Światy i kopie zapasowe",
+        "Zamknij grę. W zarządzaniu instancją otwórz Światy, wybierz zapis i utwórz kopię. Archiwa trafiają do .schema-world-backups. Ważne archiwa skopiuj na inny dysk.",
+        "Włącz kopie przed uruchomieniem dla danej instancji. Schema zachowa trzy ostatnie automatyczne kopie każdego świata i wszystkie ręczne.",
+        "Przywróć jako kopię. Otwórz zapis z dopiskiem (restored) w trybie jednoosobowym. Paszport przygód osobno zapisuje zmiany listy modów."
+      ],
+      "passport": [
+        "Paszport przygód",
+        "Wybierz instancję, znajdź paszport przez Ctrl+K i zapisz rozdział przed zmianą modów. Dodaj krótką notatkę.",
+        "Porównaj rozdział z aktualną konfiguracją, aby zobaczyć nowe, zaktualizowane i wyłączone mody. Lokalny dziennik mieści do 32 rozdziałów. Światy przywracaj z osobnej kopii."
+      ],
+      "java": [
+        "Java i pamięć",
+        "W Ustawienia → Minecraft i Java sprawdź wymaganą główną wersję Javy. Wskaż zainstalowaną Javę lub pobierz środowisko Temurin, Zulu albo Mojang.",
+        "Aby ustawić limit ręcznie, wyłącz automatyczne dostrajanie Javy i pamięci. Zapisz ścieżkę i rozmiar sterty. Zostaw zapas dla Windows i innych programów.",
+        "Jeśli Java nie startuje, usuń sprzeczne opcje JVM i sprawdź wersję."
+      ],
+      "optimization": [
+        "Inteligentna optymalizacja",
+        "Otwórz inteligentną optymalizację w ustawieniach. Powtórz test po zmianie sprzętu lub zasilania. Test grafiki mierzy WebView i nie przewiduje FPS w grze.",
+        "Wyszukaj najlepszy profil dla zainstalowanej instancji. Sprawdź Javę, stertę i mechanizm odśmiecania pamięci. Automat przy starcie przydziela do 8 GB dostępnej pamięci RAM.",
+        "Zalecane mody są opcjonalne i wymagają zgodnego loadera. Sprawdź pominięte pliki i dodaj zależności w sekcji Mody."
+      ],
+      "workspace": [
+        "Pulpit i motywy",
+        "W sekcji Widżety znajdź i dodaj panel. Przeciągnij go na kartę innego piętra. Ukrycie zachowa notatki i linki.",
+        "W ustawieniach wyglądu wybierz paletę, akcent i krycie. W personalizacji zaimportuj tapetę lub motyw i odsłuchaj dźwięki przed zapisaniem.",
+        "W ustawieniach ogólnych możesz ponownie otworzyć kreator lub wyłączyć Discord Rich Presence. Ctrl+K wyszukuje ustawienia i działania."
+      ],
+      "widgets": [
+        "Własny widżet",
+        "Naciśnij Ctrl+Shift+D, włącz tryb programisty i zapisz. Otwórz DEV → Okno testowe.",
+        "Wypróbuj licznik. Wklej kod do edytora lub zaimportuj pobrany plik .sxml. Widget.State deklaruje zmienną count używaną przez tekst i przycisk.",
+        "Sprawdź wąski i szeroki podgląd w obu motywach. Popraw wskazany wiersz i wybierz Dodaj do launchera. Zmień tytuł, etykietę lub krok."
+      ],
+      "sounds": [
+        "Motywy dźwiękowe",
+        "W personalizacji wybierz motyw i głośność. Zaimportuj dźwięk dla gameStarted lub error. Limit to 96 KiB i osiem sekund odtwarzania.",
+        "Aby generować nuty, wklej przykład w edytorze JS. Odsłuchaj zdarzenie error, włącz motyw i zapisz. Limity to 32 KiB dla JS i 16 KiB dla CSS."
+      ],
+      "help": [
+        "Gdy gra nie startuje",
+        "Otwórz konsolę instancji i uruchom analizę awarii. Sprawdź Javę, zależności i wolną pamięć. Pełny dziennik znajdziesz w logs/schema-launcher.log.",
+        "Gdy brakuje plików, otwórz tryb programisty przez Ctrl+Shift+D i uruchom sprawdzanie plików. Przejrzyj ścieżki, nazwy i tokeny przed wysłaniem raportu."
+      ],
+      "proxy": [
+        "Proxy CurseForge",
+        "Gracze korzystają z wbudowanego proxy. Dla własnego Workera zaloguj się w Wranglerze, sprawdź nazwę w server/wrangler.jsonc i wykonaj polecenia. Klucz wpisz tylko na żądanie sekretu.",
+        "Ustaw SCHEMA_CURSEFORGE_PROXY_URL na adres HTTPS swojego Workera z końcówką /v1. Uruchom Schema ponownie i sprawdź katalog."
+      ],
+      "build": [
+        "Kompilacja i licencje",
+        "Dla Windows x64 zainstaluj Node.js 24, Rustup i MinGW-w64 z gcc i windres. Wykonaj polecenia w PowerShell w folderze repozytorium launchera. ZIP i SHA-256 znajdziesz w build.",
+        "Zapytania CurseForge przechodzą przez Worker z folderu server. Przechowuj klucz API jako sekret Workera. Nie dołączaj go do programu.",
+        "Kod Schema ma licencję GPLv3, a witryna i poradnik AGPLv3. Minecraft, Horizon, materiały i biblioteki innych autorów mają odrębne warunki."
+      ]
+    },
+    "goalTitle": "Oznacz cel",
+    "goalInfo": "Zadeklaruj goal jako tekst i done jako wartość logiczną. Input i Switch zmieniają te zmienne przez bind. If pokazuje znacznik, gdy done ma wartość true. Dane należą do widżetu i nie zmieniają ustawień gry.",
+    "goal": "Cel",
+    "done": "Gotowe",
+    "syntaxInfo": "Znak | oddziela warianty. Wybierz jedną wartość na atrybut. Poniżej znajduje się skrót składni. Aby uruchomić widżet, zaimportuj jeden z pełnych przykładów .sxml powyżej."
+  },
+  "de": {
+    "guide": "Handbuch",
+    "search": "Handbuch durchsuchen",
+    "empty": "Keine Treffer",
+    "topics": "Themen",
+    "source": "Website-Quellcode",
+    "counter": "Zähler",
+    "step": "Schritt",
+    "reset": "Zurücksetzen",
+    "syntax": "SXML-Referenz",
+    "next": "Weiter",
+    "required": "Die Anmeldung erfordert eine Freigabe von Schema durch Minecraft Services.",
+    "articles": {
+      "start": [
+        "Erster Start",
+        "Entpacke die ZIP für Windows x64 in einen beschreibbaren Ordner. Öffne Schema Launcher.exe. Bleibt das Fenster leer, installiere Microsoft Edge WebView2 Runtime.",
+        "Wähle Sprache und Konto. Öffne Konten → Microsoft und gib den angezeigten Code auf der Microsoft-Seite ein. Teile ihn mit niemandem.",
+        "Füge eine Instanz hinzu und wähle Minecraft-Version und Loader. Vanilla ist für Spiele ohne Mods. Lade die Dateien herunter, wähle die Instanz und klicke auf Spielen."
+      ],
+      "accounts": [
+        "Konten und Minecraft-Lizenz",
+        "Wähle ein Microsoft-Konto mit Zugang zur Java Edition und Minecraft-Profil. Schema prüft den Zugang online vor dem manuellen und verwalteten Start sowie vor der Einrichtung und dem Start von Horizon.",
+        "Lokale und Ely.by-Profile können den Launcher erkunden. Wechsle zum Spielen zu Microsoft. Fehlt das Profil, richte mit demselben Konto im offiziellen Launcher deinen Java-Spielernamen ein.",
+        "Lehnt Minecraft Services die Anwendung ab, braucht deren AppID eine Freigabe. Ein neues Passwort oder eine Neuinstallation hilft dabei nicht."
+      ],
+      "horizon": [
+        "Horizon",
+        "Melde dich mit dem lizenzierten Konto an. Installiere Minecraft 26.3 lokal und prüfe, ob Java verfügbar ist.",
+        "Öffne Horizon in der oberen Leiste und lade den Client herunter. Bereite die Ressourcen aus der lokalen Installation vor.",
+        "Wähle Spielen im Horizon-Modus. Schlägt die Vorbereitung fehl, prüfe die Minecraft-Version und den Java-Pfad."
+      ],
+      "instances": [
+        "Instanzen und Modpacks",
+        "Beende das Spiel und sichere die Welten. Ändere unter Instanz verwalten die Version und den Loader, übernimm die Auswahl und lade die Dateien herunter. Prüfe bestehende Mods auf Kompatibilität.",
+        "Installiere für eine eigene Instanz ein Modpack unter Mods und Modpacks. Das Manifest bestimmt Version und Loader. Gruppiere Instanzen in der Bibliothek nach Kategorien."
+      ],
+      "mods": [
+        "Mods und Pakete",
+        "Öffne Instanz verwalten → Mods. Filtere Modrinth oder CurseForge nach Spielversion und Loader. Eine Fabric-Mod braucht einen kompatiblen Loader.",
+        "Installiere erforderliche Abhängigkeiten. Deaktiviere doppelte oder inkompatible Dateien. Bei Updates landen alte Versionen in .schema-mod-backups.",
+        "Importiere ZIP-Dateien unter Ressourcenpakete oder Shader. Aktiviere sie und wähle das Paket im Spiel aus. Shader brauchen eine passende Mod."
+      ],
+      "worlds": [
+        "Welten und Sicherungen",
+        "Beende das Spiel. Öffne Instanz verwalten → Welten, wähle einen Spielstand und sichere ihn. Archive liegen in .schema-world-backups. Kopiere wichtige Archive auf ein anderes Laufwerk.",
+        "Aktiviere Sicherungen vor dem Start pro Instanz. Schema behält die letzten drei automatischen Kopien jeder Welt und alle manuellen Sicherungen.",
+        "Stelle die Welt als Kopie wieder her. Öffne den Spielstand mit dem Zusatz (restored) im Einzelspielermodus. Der Abenteuerpass erfasst Änderungen der Mod-Liste separat."
+      ],
+      "passport": [
+        "Abenteuerpass",
+        "Wähle eine Instanz und suche den Abenteuerpass mit Ctrl+K. Zeichne vor Änderungen an Mods ein Kapitel mit einer Notiz auf.",
+        "Vergleiche es mit der aktuellen Instanz, um neue, aktualisierte und deaktivierte Mods zu sehen. Das lokale Journal speichert bis zu 32 Kapitel. Für Welten brauchst du eine separate Sicherung."
+      ],
+      "java": [
+        "Java und Arbeitsspeicher",
+        "Prüfe unter Einstellungen → Minecraft und Java die benötigte Java-Hauptversion. Wähle eine lokale Installation oder lade Java von Temurin, Zulu oder Mojang herunter.",
+        "Deaktiviere für ein manuelles Limit die automatische Java- und Speicheranpassung. Speichere Java-Pfad und Heap-Größe. Lass Speicher für Windows und andere Programme frei.",
+        "Startet Java nicht, entferne widersprüchliche JVM-Optionen und prüfe die Version erneut."
+      ],
+      "optimization": [
+        "Intelligente Optimierung",
+        "Öffne die intelligente Optimierung in den Einstellungen. Wiederhole den Test nach Hardware- oder Energieänderungen. Der Grafiktest misst WebView und sagt keine Minecraft-FPS voraus.",
+        "Suche das beste Profil für eine installierte Instanz. Prüfe Java, Heap und Garbage Collector. Die Automatik berücksichtigt beim Start den verfügbaren RAM und weist bis zu 8 GB zu.",
+        "Empfohlene Mods sind optional und brauchen einen passenden Loader. Prüfe übersprungene Dateien und ergänze Abhängigkeiten unter Mods."
+      ],
+      "workspace": [
+        "Arbeitsbereich und Designs",
+        "Suche unter Widgets ein Fenster und füge es hinzu. Ziehe es auf den Reiter einer anderen Etage. Beim Ausblenden bleiben Notizen und Links erhalten.",
+        "Wähle unter Darstellung Palette, Akzent und Deckkraft. Unter Personalisierung kannst du Hintergrundbilder oder Designs importieren und Klänge vorhören.",
+        "Unter Allgemein kannst du den Assistenten erneut öffnen oder Discord Rich Presence deaktivieren. Ctrl+K sucht Aktionen und Einstellungen."
+      ],
+      "widgets": [
+        "Eigenes Widget",
+        "Drücke Ctrl+Shift+D, aktiviere den Entwicklermodus und speichere. Wähle DEV → Testfenster öffnen.",
+        "Probiere den Zähler aus. Füge den Code im Editor ein oder importiere die heruntergeladene .sxml-Datei. Widget.State definiert count für Text und Schaltfläche.",
+        "Teste schmale und breite Ansichten in beiden Designs. Korrigiere gemeldete Zeilen und wähle Zum Launcher hinzufügen. Passe Titel, Beschriftung oder Schrittweite an."
+      ],
+      "sounds": [
+        "Klangthemen",
+        "Wähle unter Personalisierung Thema und Lautstärke. Importiere Audio für gameStarted oder error. Jeder Clip darf 96 KiB groß sein und spielt bis zu acht Sekunden.",
+        "Füge für erzeugte Töne das Beispiel in den JS-Editor ein. Höre error vor, aktiviere das Thema und speichere. Die Grenzen sind 32 KiB für JS und 16 KiB für CSS."
+      ],
+      "help": [
+        "Wenn das Spiel nicht startet",
+        "Öffne die Instanzkonsole und starte die Absturzanalyse. Prüfe Java, Abhängigkeiten und freien Speicher. Das vollständige Protokoll liegt in logs/schema-launcher.log.",
+        "Fehlen Dateien, öffne mit Ctrl+Shift+D den Entwicklermodus und starte die Dateiprüfung. Prüfe Pfade, Namen und Tokens, bevor du Berichte teilst."
+      ],
+      "proxy": [
+        "CurseForge-Proxy",
+        "Spieler nutzen den integrierten Proxy. Melde dich für einen eigenen Worker bei Wrangler an, prüfe den Namen in server/wrangler.jsonc und führe die Befehle aus. Gib den Schlüssel nur bei der Secret-Abfrage ein.",
+        "Setze SCHEMA_CURSEFORGE_PROXY_URL auf die HTTPS-Adresse deines Workers mit der Endung /v1. Starte Schema neu und prüfe den Katalog."
+      ],
+      "build": [
+        "Build und Lizenzen",
+        "Installiere für Windows x64 Node.js 24, Rustup und MinGW-w64 mit gcc und windres. Führe die Befehle in PowerShell im Launcher-Repository aus. ZIP und SHA-256 liegen dann in build.",
+        "CurseForge-Anfragen laufen über den Worker in server. Hinterlege den API-Schlüssel als Worker-Secret. Packe ihn nie in die Anwendung.",
+        "Der Code von Schema steht unter GPLv3, Website und Handbuch unter AGPLv3. Für Minecraft, Horizon und Inhalte und Bibliotheken Dritter gelten eigene Bedingungen."
+      ]
+    },
+    "goalTitle": "Ein Ziel abhaken",
+    "goalInfo": "Definiere goal als Text und done als Wahrheitswert. Input und Switch ändern diese Variablen mit bind. If zeigt die Markierung, wenn done den Wert true hat. Das Widget ändert keine Spieleinstellungen.",
+    "goal": "Ziel",
+    "done": "Erledigt",
+    "syntaxInfo": "Das Zeichen | trennt Alternativen. Wähle einen Wert je Attribut. Unten steht die Kurzform der Syntax. Importiere zum Ausprobieren eines der vollständigen .sxml-Beispiele oben."
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "en": [
+    {
+      "title": "Root & State",
+      "summary": "Declare variables in <Widget.State> and bind with {var} or bind=\"var\".",
+      "items": [
+        "<Widget title=\"...\" subtitle=\"...\" padding=\"12\">",
+        "<Var name=\"x\" type=\"number|string|boolean\" value=\"...\" />"
+      ]
+    },
+    {
+      "title": "Layout & Display",
+      "summary": "M3 containers and read-only blocks inherit launcher surface and accent colors.",
+      "items": [
+        "Layout: <Stack spacing>, <Row justify align wrap>, <Grid columns>, <Card variant=\"soft|surface|accent\">, <Divider />",
+        "Output: <Text variant=\"title|subtitle|body|muted|mono|stat\" tone=\"...\" text=\"...\" />, <Badge tone=\"...\" />, <KeyValue label value />, <Progress value max showValue=\"true\" />"
+      ]
+    },
+    {
+      "title": "Controls & Conditions",
+      "summary": "Interactive inputs mutate state safely with zero JavaScript.",
+      "items": [
+        "<Button label=\"+1\" variant=\"primary|secondary|ghost|danger\" action=\"set|toggle|increment|decrement|reset\" target=\"count\" expr=\"count + 1\" />",
+        "<Switch bind />, <Input bind placeholder maxLength />, <Slider bind min max step unit />, <Select bind options=\"k:Label,...\" />",
+        "<If condition=\"{flag}\">...</If>, <Tabs bind=\"tab\"><Tab id label>...</Tab></Tabs>"
+      ]
+    },
+    {
+      "title": "Expressions & Limits",
+      "summary": "Safe expression evaluator and hard bounds protect FPS and memory.",
+      "items": [
+        "Operators: + - * / % == != < <= > >= && || ! ? :",
+        "Helpers: min(), max(), clamp(v, lo, hi), round(), floor(), ceil(), len(s)",
+        "Limits: 256 KB source, 250 nodes, depth 16, 32 vars, 256 ops. No <script>, <iframe>, or on* handlers."
+      ]
+    }
+  ],
+  "uk": [
+    {
+      "title": "Корінь і стан",
+      "summary": "Оголошуйте змінні у <Widget.State> і підставляйте через {var} або bind=\"var\".",
+      "items": [
+        "<Widget title=\"...\" subtitle=\"...\" padding=\"12\">",
+        "<Var name=\"x\" type=\"number|string|boolean\" value=\"...\" />"
+      ]
+    },
+    {
+      "title": "Розмітка та відображення",
+      "summary": "Контейнери та картки автоматично беруть кольори й поверхні лаунчера.",
+      "items": [
+        "Сітка: <Stack spacing>, <Row justify align wrap>, <Grid columns>, <Card variant=\"soft|surface|accent\">, <Divider />",
+        "Вивід: <Text variant=\"title|subtitle|body|muted|mono|stat\" tone=\"...\" text=\"...\" />, <Badge tone=\"...\" />, <KeyValue label value />, <Progress value max showValue=\"true\" />"
+      ]
+    },
+    {
+      "title": "Контроли та умови",
+      "summary": "Інтерактивні дії змінюють стан без JavaScript.",
+      "items": [
+        "<Button label=\"+1\" variant=\"primary|secondary|ghost|danger\" action=\"set|toggle|increment|decrement|reset\" target=\"count\" expr=\"count + 1\" />",
+        "<Switch bind />, <Input bind placeholder maxLength />, <Slider bind min max step unit />, <Select bind options=\"k:Назва,...\" />",
+        "<If condition=\"{flag}\">...</If>, <Tabs bind=\"tab\"><Tab id label>...</Tab></Tabs>"
+      ]
+    },
+    {
+      "title": "Вирази й обмеження",
+      "summary": "Жорсткі ліміти захищають продуктивність лаунчера.",
+      "items": [
+        "Оператори: + - * / % == != < <= > >= && || ! ? :",
+        "Функції: min(), max(), clamp(v, lo, hi), round(), floor(), ceil(), len(s)",
+        "Ліміти: 256 КБ коду, 250 вузлів, глибина 16, 32 змінні, 256 операцій. Без <script>, <iframe>, on*."
+      ]
+    }
+  ],
+  "ru": [
+    {
+      "title": "Корень и состояние",
+      "summary": "Объявляйте переменные в <Widget.State> и подставляйте через {var} или bind=\"var\".",
+      "items": [
+        "<Widget title=\"...\" subtitle=\"...\" padding=\"12\">",
+        "<Var name=\"x\" type=\"number|string|boolean\" value=\"...\" />"
+      ]
+    },
+    {
+      "title": "Макет и вывод данных",
+      "summary": "Контейнеры и карточки автоматически используют поверхности и акцент лаунчера.",
+      "items": [
+        "Сетка: <Stack spacing>, <Row justify align wrap>, <Grid columns>, <Card variant=\"soft|surface|accent\">, <Divider />",
+        "Вывод: <Text variant=\"title|subtitle|body|muted|mono|stat\" tone=\"...\" text=\"...\" />, <Badge tone=\"...\" />, <KeyValue label value />, <Progress value max showValue=\"true\" />"
+      ]
+    },
+    {
+      "title": "Контролы и условия",
+      "summary": "Интерактив меняет состояние без JavaScript.",
+      "items": [
+        "<Button label=\"+1\" variant=\"primary|secondary|ghost|danger\" action=\"set|toggle|increment|decrement|reset\" target=\"count\" expr=\"count + 1\" />",
+        "<Switch bind />, <Input bind placeholder maxLength />, <Slider bind min max step unit />, <Select bind options=\"k:Текст,...\" />",
+        "<If condition=\"{flag}\">...</If>, <Tabs bind=\"tab\"><Tab id label>...</Tab></Tabs>"
+      ]
+    },
+    {
+      "title": "Выражения и лимиты",
+      "summary": "Безопасный вычислитель и жёсткие лимиты защищают ПК от нагрузки.",
+      "items": [
+        "Операторы: + - * / % == != < <= > >= && || ! ? :",
+        "Функции: min(), max(), clamp(v, lo, hi), round(), floor(), ceil(), len(s)",
+        "Лимиты: 256 КБ кода, 250 узлов, глубина 16, 32 переменные, 256 операций. Без <script>, <iframe> и on*."
+      ]
+    }
+  ],
+  "pl": [
+    {
+      "title": "Rdzeń i stan",
+      "summary": "Deklaruj zmienne w <Widget.State> i wiąż przez {var} lub bind=\"var\".",
+      "items": [
+        "<Widget title=\"...\" subtitle=\"...\" padding=\"12\">",
+        "<Var name=\"x\" type=\"number|string|boolean\" value=\"...\" />"
+      ]
+    },
+    {
+      "title": "Układ i wyświetlanie",
+      "summary": "Kontenery przejmują powierzchnie i akcent Material 3 launchera.",
+      "items": [
+        "Układ: <Stack spacing>, <Row justify align wrap>, <Grid columns>, <Card variant=\"soft|surface|accent\">, <Divider />",
+        "Dane: <Text variant=\"title|subtitle|body|muted|mono|stat\" tone=\"...\" text=\"...\" />, <Badge tone=\"...\" />, <KeyValue label value />, <Progress value max showValue=\"true\" />"
+      ]
+    },
+    {
+      "title": "Kontrolki i warunki",
+      "summary": "Akcje modyfikują stan bezpiecznie bez JavaScriptu.",
+      "items": [
+        "<Button label=\"+1\" variant=\"primary|secondary|ghost|danger\" action=\"set|toggle|increment|decrement|reset\" target=\"count\" expr=\"count + 1\" />",
+        "<Switch bind />, <Input bind placeholder maxLength />, <Slider bind min max step unit />, <Select bind options=\"k:Etykieta,...\" />",
+        "<If condition=\"{flag}\">...</If>, <Tabs bind=\"tab\"><Tab id label>...</Tab></Tabs>"
+      ]
+    },
+    {
+      "title": "Wyrażenia i limity",
+      "summary": "Ograniczenia chronią wydajność i bezpieczeństwo.",
+      "items": [
+        "Operatory: + - * / % == != < <= > >= && || ! ? :",
+        "Funkcje: min(), max(), clamp(v, lo, hi), round(), floor(), ceil(), len(s)",
+        "Limity: 256 KB, 250 węzłów, głębokość 16, 32 zmienne, 256 operacji. Bez <script>, <iframe>, on*."
+      ]
+    }
+  ],
+  "de": [
+    {
+      "title": "Basis & Status",
+      "summary": "Variablen in <Widget.State> definieren und via {var} oder bind=\"var\" verknüpfen.",
+      "items": [
+        "<Widget title=\"...\" subtitle=\"...\" padding=\"12\">",
+        "<Var name=\"x\" type=\"number|string|boolean\" value=\"...\" />"
+      ]
+    },
+    {
+      "title": "Layout & Anzeige",
+      "summary": "Container übernehmen direkt Material-3-Flächen und Akzentfarben.",
+      "items": [
+        "Layout: <Stack spacing>, <Row justify align wrap>, <Grid columns>, <Card variant=\"soft|surface|accent\">, <Divider />",
+        "Anzeige: <Text variant=\"title|subtitle|body|muted|mono|stat\" tone=\"...\" text=\"...\" />, <Badge tone=\"...\" />, <KeyValue label value />, <Progress value max showValue=\"true\" />"
+      ]
+    },
+    {
+      "title": "Steuerelemente & Logik",
+      "summary": "Interaktionen ändern Statuswerte sicher ohne JavaScript.",
+      "items": [
+        "<Button label=\"+1\" variant=\"primary|secondary|ghost|danger\" action=\"set|toggle|increment|decrement|reset\" target=\"count\" expr=\"count + 1\" />",
+        "<Switch bind />, <Input bind placeholder maxLength />, <Slider bind min max step unit />, <Select bind options=\"k:Label,...\" />",
+        "<If condition=\"{flag}\">...</If>, <Tabs bind=\"tab\"><Tab id label>...</Tab></Tabs>"
+      ]
+    },
+    {
+      "title": "Ausdrücke & Limits",
+      "summary": "Feste Grenzen schützen Speicher und Bildrate.",
+      "items": [
+        "Operatoren: + - * / % == != < <= > >= && || ! ? :",
+        "Funktionen: min(), max(), clamp(v, lo, hi), round(), floor(), ceil(), len(s)",
+        "Limits: 256 KB, 250 Elemente, Tiefe 16, 32 Variablen, 256 Ops. Kein <script>, <iframe>, on*."
+      ]
+    }
+  ],
+  "es": [
+    {
+      "title": "Raíz y estado",
+      "summary": "Declara variables en <Widget.State> y enlaza con {var} o bind=\"var\".",
+      "items": [
+        "<Widget title=\"...\" subtitle=\"...\" padding=\"12\">",
+        "<Var name=\"x\" type=\"number|string|boolean\" value=\"...\" />"
+      ]
+    },
+    {
+      "title": "Diseño y visualización",
+      "summary": "Los contenedores heredan superficies y color de acento Material 3.",
+      "items": [
+        "Diseño: <Stack spacing>, <Row justify align wrap>, <Grid columns>, <Card variant=\"soft|surface|accent\">, <Divider />",
+        "Datos: <Text variant=\"title|subtitle|body|muted|mono|stat\" tone=\"...\" text=\"...\" />, <Badge tone=\"...\" />, <KeyValue label value />, <Progress value max showValue=\"true\" />"
+      ]
+    },
+    {
+      "title": "Controles y condiciones",
+      "summary": "Las interacciones actualizan el estado de forma segura sin JS.",
+      "items": [
+        "<Button label=\"+1\" variant=\"primary|secondary|ghost|danger\" action=\"set|toggle|increment|decrement|reset\" target=\"count\" expr=\"count + 1\" />",
+        "<Switch bind />, <Input bind placeholder maxLength />, <Slider bind min max step unit />, <Select bind options=\"k:Texto,...\" />",
+        "<If condition=\"{flag}\">...</If>, <Tabs bind=\"tab\"><Tab id label>...</Tab></Tabs>"
+      ]
+    },
+    {
+      "title": "Expresiones y límites",
+      "summary": "Reglas estrictas protegen el rendimiento y la seguridad.",
+      "items": [
+        "Operadores: + - * / % == != < <= > >= && || ! ? :",
+        "Funciones: min(), max(), clamp(v, lo, hi), round(), floor(), ceil(), len(s)",
+        "Límites: 256 KB, 250 nodos, profundidad 16, 32 variables, 256 ops. Sin <script>, <iframe>, on*."
+      ]
+    }
+  ]
+}
